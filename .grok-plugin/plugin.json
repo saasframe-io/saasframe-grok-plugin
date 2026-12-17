@@ -1,0 +1,11 @@
+{
+  "name": "saasframe",
+  "version": "1.0.0",
+  "description": "SaaSFrame for Grok Build via the hosted SaaSFrame MCP server: real SaaS website pages, product screens, user flows and UI sections with the design tokens measured on each live page, a design guide per screen type, and exports to code. Sign in with your SaaSFrame account on first connect.",
+  "author": { "name": "SaaSFrame", "url": "https://www.saasframe.io" },
+  "homepage": "https://www.saasframe.io/agents",
+  "repository": "https://github.com/saasframe-io/saasframe-grok-plugin",
+  "license": "MIT",
+  "keywords": ["saasframe", "saasframe mcp", "saasframe screens", "saasframe flows", "saasframe design"],
+  "logo": "assets/logo.svg"
+}
